@@ -1,0 +1,7 @@
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+local-preview/
+本地预览.html
+.DS_Store
+Thumbs.db

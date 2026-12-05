@@ -1,0 +1,30 @@
+:root {
+  --nw-bg-canvas: #0E0B16;
+  --nw-bg-surface: #161224;
+  --nw-bg-panel: #1F1933;
+  --nw-bg-panel-hover: #282042;
+  --nw-border-subtle: #32294D;
+  --nw-border-focus: #6D55B8;
+
+  --nw-text-primary: #F3E8FF;
+  --nw-text-secondary: #A799C7;
+  --nw-text-muted: #7F71A3;
+
+  --nw-accent-violet: #A78BFA;
+  --nw-accent-violet-soft: rgba(167, 139, 250, 0.14);
+  --nw-signal-cyan: #2DD4BF;
+  --nw-signal-cyan-soft: rgba(45, 212, 191, 0.14);
+  --nw-badge-gold: #FBBF24;
+  --nw-badge-gold-soft: rgba(251, 191, 36, 0.14);
+  --nw-alert-rose: #FB7185;
+  --nw-alert-rose-soft: rgba(251, 113, 133, 0.14);
+
+  --nw-font-sans: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  --nw-font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --nw-radius-sm: 6px;
+  --nw-radius-md: 10px;
+  --nw-radius-lg: 14px;
+  --nw-container-max: 1180px;
+  --nw-shadow-card: 0 10px 30px rgba(4, 2, 12, 0.45);
+}
