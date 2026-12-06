@@ -79,12 +79,15 @@ function main() {
   const goRedirectMap = new Map();
   if (fs.existsSync(redirectsPath)) {
     const redirectsContent = fs.readFileSync(redirectsPath, 'utf8');
-    if (!redirectsContent.includes('/index.html / 301') || !redirectsContent.includes('https://www.jichangtu.vip/* https://jichangtu.vip/:splat 301')) {
-      errors.push('_redirects 缺少 301 规范化跳转规则');
+    if (!redirectsContent.includes('/index.html / 301')) {
+      errors.push('_redirects 缺少 /index.html / 301 规范化跳转规则');
     }
     for (const line of redirectsContent.split(/\r?\n/)) {
       const trimmed = line.trim();
       if (!trimmed || trimmed.startsWith('#')) continue;
+      if (!trimmed.startsWith('/')) {
+        errors.push(`_redirects 源路径必须以 / 开头（禁止 http/https 完整域名）: ${trimmed}`);
+      }
       const parts = trimmed.split(/\s+/);
       if (parts.length >= 3 && parts[0].startsWith('/go/') && parts[2] === '302') {
         goRedirectMap.set(parts[0], parts[1]);
